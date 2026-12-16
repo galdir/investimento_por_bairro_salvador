@@ -1,0 +1,143 @@
+{
+  "id": "7cc2640f-d66c-4a0f-b4cb-c8f28b220422",
+  "unidadeGestora": "SEMOP",
+  "numeroContrato": "2026CT006045",
+  "numeroContratoOriginal": "0372026",
+  "nuProcesso": "2481972026",
+  "objeto": "adesão ata gesso, instalação gesso, divisórias",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "4M ENGENHARIA LTDA",
+    "cnpj": "24.704.679/0001-68",
+    "totalObras": 5,
+    "totalObrasAtivas": 5,
+    "valorTotalContratado": 4377280.84,
+    "outrasObrasCount": 4,
+    "outrasObrasIds": [
+      "bee773cd-777c-44de-8564-8b1446b1a25f",
+      "d0822e20-15ee-4aca-8545-b293cc72aaa1",
+      "5091ed86-3215-4e3b-8903-087266b5bee6",
+      "5cd1fbe9-0bc7-4122-8869-c56659c7d3ac"
+    ]
+  },
+  "vigencia": {
+    "dataInicio": "2026-12-11T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2027-12-10T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-12-11T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 227182.48,
+    "valorContratualVigente": 227182.48,
+    "valorEmpenhado": 227182.48,
+    "valorLiquidado": 0,
+    "valorPago": 0.0,
+    "percentualExecutado": 0.0,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "6451f4c6-9c39-4d8f-8fd1-defbf64e8721",
+      "descOrgao": "Secretaria Municipal de Ordem Pública",
+      "cdUnGestora": "456002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG GCM - Guarda Civil Municipal",
+      "notaEmpenho": "2026NE000883",
+      "dataEmpenho": "11/12/2026",
+      "nomeCredor": "4M ENGENHARIA LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Principal",
+      "elemDespesa": "Material de Consumo",
+      "subElemDespesa": "Material para Manutenção de Bens Imóveis",
+      "valEmpenhado": "54.542,50",
+      "valBrutLiquidacao": null,
+      "pago": null
+    },
+    {
+      "id": "eeeda4bc-eec6-4280-b027-7ec5bd310ae5",
+      "descOrgao": "Secretaria Municipal de Ordem Pública",
+      "cdUnGestora": "456002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG GCM - Guarda Civil Municipal",
+      "notaEmpenho": "2026NE000882",
+      "dataEmpenho": "11/12/2026",
+      "nomeCredor": "4M ENGENHARIA LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Principal",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Manutenção e Conservação de bens imóveis",
+      "valEmpenhado": "172.639,98",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [],
+  "pagamentos": [],
+  "tema": "Manutenção Urbana e Outros",
+  "vocacao": "Vizinhança e Comunidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Escopo Cidade (Não-Localizado)",
+  "bairro": null,
+  "prefeituraBairro": null,
+  "latitude": null,
+  "longitude": null,
+  "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "456002",
+      "unidadeGestora": "SEMOP",
+      "nuContratoSigef": "2026CT006045"
+    },
+    "nuProcesso": "2481972026",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Escopo Cidade (Não-Localizado)",
+      "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+      "bairro": null,
+      "prefeituraBairro": null,
+      "origem": "Contrato sem localização territorial específica (Não-Localizado (Transparência Opaca))"
+    }
+  },
+  "cdUnidadeGestora": "456002",
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-14",
+    "pagamentosConsolidados": false,
+    "situacao": "sem_registros"
+  },
+  "versaoDados": "363fea9fddc349229672e974a8e84878"
+}

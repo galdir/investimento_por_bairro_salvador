@@ -1,0 +1,158 @@
+{
+  "id": "69a95114-6a0e-4d9f-b218-375aaa9af0bb",
+  "unidadeGestora": "SEINFRA",
+  "numeroContrato": "2026CT005901",
+  "numeroContratoOriginal": "0102026",
+  "nuProcesso": "0559922026",
+  "objeto": "Fornecimento e Instalação de Assentos Rebatíveis para Arquibancadas Fixas do Complexo Multiuso Arena Salvador, localizado Avenida Otávio Mangabeira ¿ Boca do Rio - Salvador/BA",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "DACOR SPORTS LTDA",
+    "cnpj": "",
+    "totalObras": 1,
+    "totalObrasAtivas": 1,
+    "valorTotalContratado": 2506412.84,
+    "outrasObrasCount": 0,
+    "outrasObrasIds": []
+  },
+  "vigencia": {
+    "dataInicio": "2026-08-19T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2026-12-16T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-08-19T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 2506412.84,
+    "valorContratualVigente": 2506412.84,
+    "valorEmpenhado": 2506412.84,
+    "valorLiquidado": 1247936.74,
+    "valorPago": 0.0,
+    "percentualExecutado": 49.79,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "f69c6804-0b7f-4aaa-9b89-f248c751d398",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "cdUnGestora": "616002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "notaEmpenho": "2026NE001585",
+      "dataEmpenho": "12/11/2026",
+      "nomeCredor": "DACOR SPORTS LTDA",
+      "fonteRecurso": "Recursos de Operações de Crédito Interna - Principal - Tesouro",
+      "elemDespesa": "Obras e Instalações",
+      "subElemDespesa": "Construção e Ampliação de Imóveis de Uso Recreativo",
+      "valEmpenhado": "2.506.412,84",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [
+    {
+      "id": "a648ec13-861f-468c-95e5-733637e08904",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001585",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "DACOR SPORTS LTDA",
+      "notaLiquidacao": "2026NL024749",
+      "notaLancamento": "2026NL024749",
+      "numProcesso": "02620442026",
+      "dataLiquidacao": "01/12/2026",
+      "valLiqLiquidacao": "629.365,16",
+      "valBrutLiquidacao": "629.365,16",
+      "valEmpenho": "2.506.412,84",
+      "descObsLiquidacao": "FORNEC. E INSTAL. DE ASSSENTOS  REBATÍVEIS P/ ARQUIBANCADAS FIXAS DO COMPL. MULTIUSO ARENA",
+      "pago": "0,00"
+    },
+    {
+      "id": "498c948a-282d-4b29-9243-172ff6f117fb",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001585",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "DACOR SPORTS LTDA",
+      "notaLiquidacao": "2026NL025248",
+      "notaLancamento": "2026NL025248",
+      "numProcesso": "02736622026",
+      "dataLiquidacao": "09/12/2026",
+      "valLiqLiquidacao": "618.571,58",
+      "valBrutLiquidacao": "618.571,58",
+      "valEmpenho": "2.506.412,84",
+      "descObsLiquidacao": "FORNEC. E INSTALAÇÃO DE ASSENTOS REBATIVEIS P/ ARQUIBANCADAS FIXAS DO COMPLEXO MULTIUSO AR",
+      "pago": "0,00"
+    }
+  ],
+  "pagamentos": [],
+  "tema": "Mobilidade, Pavimentação e Drenagem",
+  "vocacao": "Equipamentos e Marcos da Cidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Bairro",
+  "bairro": "Boca do Rio",
+  "prefeituraBairro": "Itapuã/Ipitanga",
+  "latitude": -12.975454,
+  "longitude": -38.428853,
+  "estagioAlocacao": "Stage 1 (Bairro / Sublocalidade)",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "616002",
+      "unidadeGestora": "SEINFRA",
+      "nuContratoSigef": "2026CT005901"
+    },
+    "nuProcesso": "0559922026",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Bairro",
+      "estagioAlocacao": "Stage 1 (Bairro / Sublocalidade)",
+      "bairro": "Boca do Rio",
+      "prefeituraBairro": "Itapuã/Ipitanga",
+      "origem": "Alocação em Boca do Rio via Stage 1 (Bairro / Sublocalidade)"
+    }
+  },
+  "cdUnidadeGestora": "616002",
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-14",
+    "pagamentosConsolidados": false,
+    "situacao": "sem_registros"
+  },
+  "versaoDados": "363fea9fddc349229672e974a8e84878"
+}

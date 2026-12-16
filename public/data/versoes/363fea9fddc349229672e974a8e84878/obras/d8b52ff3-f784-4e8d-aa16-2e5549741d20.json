@@ -1,0 +1,147 @@
+{
+  "id": "d8b52ff3-f784-4e8d-aa16-2e5549741d20",
+  "unidadeGestora": "SEMAN",
+  "numeroContrato": "2026CT005845",
+  "numeroContratoOriginal": "772026",
+  "nuProcesso": "2219112026",
+  "objeto": "CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA PARA MANUTENÇÃO DA ESTRUTURA\r\nMETÁLICA DAS COBERTURAS EM ARGAMASSA ARMADA E SERVIÇOS CORRELATOS PARA PASSARELA,\r\nLOCALIZADA NA AV. ACM",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+    "cnpj": "36.162.788/0001-80",
+    "totalObras": 8,
+    "totalObrasAtivas": 8,
+    "valorTotalContratado": 1593556.82,
+    "outrasObrasCount": 7,
+    "outrasObrasIds": [
+      "997406e4-c3d5-4dd6-88e6-e0495efaabb3",
+      "0cfaf931-f3f6-4446-9183-d652de4988ec",
+      "a6bd7983-3eee-48a2-b4cd-ebdaef6e4cb2",
+      "474b5483-3d1e-4ae4-b3a8-24bd59eaab29",
+      "187b7bd2-8a2a-4647-a66a-fb6e1ac12126",
+      "34099dae-c047-4cc7-ab2c-b8d32069f06f",
+      "ceb2278c-b083-4582-a2fa-cbf4861b4a39"
+    ]
+  },
+  "vigencia": {
+    "dataInicio": "2026-11-13T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2027-03-12T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-11-13T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 87824.65,
+    "valorContratualVigente": 87824.65,
+    "valorEmpenhado": 25905.1,
+    "valorLiquidado": 24195.36,
+    "valorPago": 0.0,
+    "percentualExecutado": 27.55,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "e52c538c-14d2-47dd-a7d6-cbfdae4a766a",
+      "descOrgao": "Secretaria Municipal de Manutenção da Cidade",
+      "cdUnGestora": "567002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG DESAL - Companhia de Desenvolvimento Urbano de Salvador",
+      "notaEmpenho": "2026NE001524",
+      "dataEmpenho": "09/12/2026",
+      "nomeCredor": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Principal",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Serviços de Arquitetura e Engenharia",
+      "valEmpenhado": "25.905,10",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [
+    {
+      "id": "6957d859-4a77-4c29-8fd7-c92cb5d9ff0b",
+      "descOrgao": "Secretaria Municipal de Manutenção da Cidade",
+      "siglaOrgao": "SEMAN",
+      "notaEmpenho": "2026NE001524",
+      "codUnGestora": "567002",
+      "descUnGestora": "UG DESAL - Companhia de Desenvolvimento Urbano de Salvador",
+      "siglaUnGestora": "DESAL",
+      "nomeCredor": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+      "notaLiquidacao": "2026NL010804",
+      "notaLancamento": "2026NL010804",
+      "numProcesso": "02774542026",
+      "dataLiquidacao": "14/12/2026",
+      "valLiqLiquidacao": "24.195,36",
+      "valBrutLiquidacao": "25.905,10",
+      "valEmpenho": "25.905,10",
+      "descObsLiquidacao": "MONTRAÇO - LAVAGEM E COBERTURA DE ALTA PRESSÃO - PROC 277454/2026 - NF 1 - NFTS 1300",
+      "pago": "0,00"
+    }
+  ],
+  "pagamentos": [],
+  "tema": "Mobilidade, Pavimentação e Drenagem",
+  "vocacao": "Vizinhança e Comunidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Escopo Cidade (Não-Localizado)",
+  "bairro": null,
+  "prefeituraBairro": null,
+  "latitude": null,
+  "longitude": null,
+  "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "567002",
+      "unidadeGestora": "SEMAN",
+      "nuContratoSigef": "2026CT005845"
+    },
+    "nuProcesso": "2219112026",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Escopo Cidade (Não-Localizado)",
+      "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+      "bairro": null,
+      "prefeituraBairro": null,
+      "origem": "Contrato sem localização territorial específica (Não-Localizado (Transparência Opaca))"
+    }
+  },
+  "cdUnidadeGestora": "567002",
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-14",
+    "pagamentosConsolidados": false,
+    "situacao": "sem_registros"
+  },
+  "versaoDados": "363fea9fddc349229672e974a8e84878"
+}
