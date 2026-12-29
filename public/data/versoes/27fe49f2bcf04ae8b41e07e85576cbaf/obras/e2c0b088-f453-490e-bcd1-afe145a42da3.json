@@ -1,0 +1,147 @@
+{
+  "id": "e2c0b088-f453-490e-bcd1-afe145a42da3",
+  "unidadeGestora": "SEMAN",
+  "numeroContrato": "2026CT006061",
+  "numeroContratoOriginal": "812026",
+  "nuProcesso": "1966762026",
+  "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA DE FABRICAÇÃO E MONTAGEM DE ABRIGO METÁLICO SIMPLES PARA PARADA DE ÔNIBUS, INCLUINDO TODOS OS MATERIAIS CONSUMÍVEIS E MÃO DE OBRA  NECESSÁRIOS, LOCALIZADOS EM DIVERSOS LOGRADOUROS DO MUNICÍPIO DE SALVADOR",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+    "cnpj": "36.162.788/0001-80",
+    "totalObras": 9,
+    "totalObrasAtivas": 9,
+    "valorTotalContratado": 2987515.06,
+    "outrasObrasCount": 8,
+    "outrasObrasIds": [
+      "997406e4-c3d5-4dd6-88e6-e0495efaabb3",
+      "0cfaf931-f3f6-4446-9183-d652de4988ec",
+      "d8b52ff3-f784-4e8d-aa16-2e5549741d20",
+      "a6bd7983-3eee-48a2-b4cd-ebdaef6e4cb2",
+      "474b5483-3d1e-4ae4-b3a8-24bd59eaab29",
+      "187b7bd2-8a2a-4647-a66a-fb6e1ac12126",
+      "34099dae-c047-4cc7-ab2c-b8d32069f06f",
+      "ceb2278c-b083-4582-a2fa-cbf4861b4a39"
+    ]
+  },
+  "vigencia": {
+    "dataInicio": "2026-11-30T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2027-11-29T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-11-30T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 1393958.24,
+    "valorContratualVigente": 1393958.24,
+    "valorEmpenhado": 1393958.24,
+    "valorLiquidado": 0,
+    "valorPago": 0.0,
+    "percentualExecutado": 0.0,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "de153cee-e18e-4b02-9277-c5e5bd74aaa2",
+      "descOrgao": "Secretaria Municipal de Manutenção da Cidade",
+      "cdUnGestora": "567002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG DESAL - Companhia de Desenvolvimento Urbano de Salvador",
+      "notaEmpenho": "2026NE001578",
+      "dataEmpenho": "15/12/2026",
+      "nomeCredor": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Principal",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Serviços de Arquitetura e Engenharia",
+      "valEmpenhado": "472.958,24",
+      "valBrutLiquidacao": null,
+      "pago": null
+    },
+    {
+      "id": "4d08a3f2-33d6-4322-a8c1-6474fab84ceb",
+      "descOrgao": "Secretaria Municipal de Manutenção da Cidade",
+      "cdUnGestora": "567002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG DESAL - Companhia de Desenvolvimento Urbano de Salvador",
+      "notaEmpenho": "2026NE001577",
+      "dataEmpenho": "15/12/2026",
+      "nomeCredor": "MONTRACO - MONTAGEM E SERVICOS DA CONSTRUCAO LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Principal",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Serviços de Arquitetura e Engenharia",
+      "valEmpenhado": "921.000,00",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [],
+  "pagamentos": [],
+  "tema": "Manutenção Urbana e Outros",
+  "vocacao": "Vizinhança e Comunidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Escopo Cidade (Não-Localizado)",
+  "bairro": null,
+  "prefeituraBairro": null,
+  "latitude": null,
+  "longitude": null,
+  "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "567002",
+      "unidadeGestora": "SEMAN",
+      "nuContratoSigef": "2026CT006061"
+    },
+    "nuProcesso": "1966762026",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Escopo Cidade (Não-Localizado)",
+      "estagioAlocacao": "Não-Localizado (Transparência Opaca)",
+      "bairro": null,
+      "prefeituraBairro": null,
+      "origem": "Contrato sem localização territorial específica (Não-Localizado (Transparência Opaca))"
+    }
+  },
+  "cdUnidadeGestora": "567002",
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-28",
+    "pagamentosConsolidados": false,
+    "situacao": "sem_registros"
+  },
+  "versaoDados": "27fe49f2bcf04ae8b41e07e85576cbaf"
+}

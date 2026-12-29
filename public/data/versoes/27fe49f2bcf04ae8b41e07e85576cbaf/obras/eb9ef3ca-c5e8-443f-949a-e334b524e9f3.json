@@ -1,0 +1,197 @@
+{
+  "id": "eb9ef3ca-c5e8-443f-949a-e334b524e9f3",
+  "unidadeGestora": "SEINFRA",
+  "numeroContrato": "2026CT005291",
+  "numeroContratoOriginal": "0152026",
+  "nuProcesso": "1443202026",
+  "objeto": "Contratação de empresa capacitada para fornecimento e instalação de arquibancadas retráteis e seus assentos para o Complexo Multiuso Arena Salvador, localizado Avenida Otávio Mangabeira ¿ Boca do Rio - Salvador/BA",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+    "cnpj": "",
+    "totalObras": 1,
+    "totalObrasAtivas": 1,
+    "valorTotalContratado": 5990000.0,
+    "outrasObrasCount": 0,
+    "outrasObrasIds": []
+  },
+  "vigencia": {
+    "dataInicio": "2026-09-15T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2027-03-13T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-09-15T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 5990000.0,
+    "valorContratualVigente": 5990000.0,
+    "valorEmpenhado": 5990000.0,
+    "valorLiquidado": 2343288.0,
+    "valorPago": 2343288.0,
+    "percentualExecutado": 39.12,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "628656ca-4fb6-40eb-8f0e-bcefc09de46b",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "cdUnGestora": "616002",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "notaEmpenho": "2026NE001157",
+      "dataEmpenho": "15/09/2026",
+      "nomeCredor": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+      "fonteRecurso": "Recursos de Operações de Crédito Interna - Principal - Tesouro",
+      "elemDespesa": "Obras e Instalações",
+      "subElemDespesa": "Construção e Ampliação de Edifícios Públicos",
+      "valEmpenhado": "5.990.000,00",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [
+    {
+      "id": "ad6d476a-c329-4dd8-96f6-422b5a4d9edc",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001157",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+      "notaLiquidacao": "2026NL026453",
+      "notaLancamento": "2026NL026453",
+      "numProcesso": "02854312026",
+      "dataLiquidacao": "22/12/2026",
+      "valLiqLiquidacao": "2.343.288,00",
+      "valBrutLiquidacao": "2.396.000,00",
+      "valEmpenho": "5.990.000,00",
+      "descObsLiquidacao": "FORNECIMENTO E INSTAÇÃO DE ARQUIBANCADAS RETRÁTEIS E SEUS ASSENTOS PARA O COMPLEXO MULTIUS",
+      "pago": "0,00"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "8392d9cc-1ba5-4da2-b351-1a7b077ebe28",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001157",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+      "notaLiquidacao": " ",
+      "ordBancaria": "2026OB081273",
+      "elemDespesa": "Obras e Instalações",
+      "valEmpenhado": "R$ 5.990.000,00",
+      "dataPagamento": "24/12/2026",
+      "pago": "R$ 23.960,00",
+      "descTipoPagamento": null,
+      "processoPagamento": null,
+      "detalhamento": null
+    },
+    {
+      "id": "0246f6dc-fabf-4482-940e-32e465f84f8a",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001157",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+      "notaLiquidacao": " ",
+      "ordBancaria": "2026OB081273",
+      "elemDespesa": "Obras e Instalações",
+      "valEmpenhado": "R$ 5.990.000,00",
+      "dataPagamento": "24/12/2026",
+      "pago": "R$ 28.752,00",
+      "descTipoPagamento": null,
+      "processoPagamento": null,
+      "detalhamento": null
+    },
+    {
+      "id": "75e7070a-1f28-400c-b4c2-b40cb1540abd",
+      "descOrgao": "Secretaria Municipal de Infraestrutura e Obras Públicas",
+      "siglaOrgao": "SEINFRA",
+      "notaEmpenho": "2026NE001157",
+      "codUnGestora": "616002",
+      "descUnGestora": "UG SUCOP - Superintendência de Obras Públicas de Salvador",
+      "siglaUnGestora": "SUCOP",
+      "nomeCredor": "RECOMA CONSTRUCOES, COMERCIO E INDUSTRIA LTDA",
+      "notaLiquidacao": "2026NL026453",
+      "ordBancaria": "2026OB081273",
+      "elemDespesa": "Obras e Instalações",
+      "valEmpenhado": "R$ 5.990.000,00",
+      "dataPagamento": "24/12/2026",
+      "pago": "R$ 2.290.576,00",
+      "descTipoPagamento": null,
+      "processoPagamento": null,
+      "detalhamento": null
+    }
+  ],
+  "tema": "Mobilidade, Pavimentação e Drenagem",
+  "vocacao": "Equipamentos e Marcos da Cidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Bairro",
+  "bairro": "Boca do Rio",
+  "prefeituraBairro": "Itapuã/Ipitanga",
+  "latitude": -12.975454,
+  "longitude": -38.428853,
+  "estagioAlocacao": "Cache",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "616002",
+      "unidadeGestora": "SEINFRA",
+      "nuContratoSigef": "2026CT005291"
+    },
+    "nuProcesso": "1443202026",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Bairro",
+      "estagioAlocacao": "Cache",
+      "bairro": "Boca do Rio",
+      "prefeituraBairro": "Itapuã/Ipitanga",
+      "origem": "Alocação em Boca do Rio via Cache"
+    }
+  },
+  "cdUnidadeGestora": "616002",
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-28",
+    "pagamentosConsolidados": false,
+    "situacao": "saldo_registrado"
+  },
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "versaoDados": "27fe49f2bcf04ae8b41e07e85576cbaf"
+}

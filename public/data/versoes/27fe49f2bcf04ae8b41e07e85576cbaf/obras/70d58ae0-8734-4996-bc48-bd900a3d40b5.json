@@ -1,0 +1,178 @@
+{
+  "id": "70d58ae0-8734-4996-bc48-bd900a3d40b5",
+  "unidadeGestora": "SMED",
+  "numeroContrato": "2026CT004845",
+  "numeroContratoOriginal": "3132026",
+  "nuProcesso": "1760892024",
+  "objeto": "Prestação de serviços de manutenção de extintores de incêndio, fornecimento e instalação de extintores, iluminação de emergência e placas de sinalização de segurança contra incêndio e pânico, destinados ao\r\natendimento das unidades escolares e administrativas da Secretaria Municipal da Educação ¿\r\nSMED",
+  "situacao": "Em Execução",
+  "empreiteira": {
+    "razaoSocial": "PHM CONSTRUCOES E COMBATE A INCENDIO LTDA",
+    "cnpj": "",
+    "totalObras": 1,
+    "totalObrasAtivas": 1,
+    "valorTotalContratado": 209325.0,
+    "outrasObrasCount": 0,
+    "outrasObrasIds": []
+  },
+  "vigencia": {
+    "dataInicio": "2026-08-12T00:00:00.000Z",
+    "dataFimOriginal": null,
+    "dataTerminoAtualizado": "2027-08-12T00:00:00.000Z",
+    "prazoOriginal": "Conforme Contrato",
+    "prazoAtualizado": "Conforme Contrato"
+  },
+  "dom": {
+    "nuDom": "Não informado",
+    "dataPublicacao": "2026-08-12T00:00:00.000Z"
+  },
+  "funilFinanceiro": {
+    "valorOriginal": 209325.0,
+    "valorContratualVigente": 209325.0,
+    "valorEmpenhado": 22336.8,
+    "valorLiquidado": 22336.8,
+    "valorPago": 20147.79,
+    "percentualExecutado": 10.67,
+    "valorAditivos": 0.0,
+    "deltaPercentualAditivos": 0.0
+  },
+  "aditivos": [],
+  "dotacao": [],
+  "empenhos": [
+    {
+      "id": "e7d4a42c-233f-4412-8031-5143e3f8c9bc",
+      "descOrgao": "Secretaria Municipal da Educação",
+      "cdUnGestora": "441010",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG FME - Fundo Municipal de Educação",
+      "notaEmpenho": "2026NE011749",
+      "dataEmpenho": "17/12/2026",
+      "nomeCredor": "PHM CONSTRUCOES E COMBATE A INCENDIO LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Educação",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Manutenção e Conservação de Máquinas e Equipamentos",
+      "valEmpenhado": "-186.988,20",
+      "valBrutLiquidacao": null,
+      "pago": null
+    },
+    {
+      "id": "9680331c-60b2-4392-a90d-56f8abfc6c3d",
+      "descOrgao": "Secretaria Municipal da Educação",
+      "cdUnGestora": "441010",
+      "nmFuncao": null,
+      "nmSubFuncao": null,
+      "dsCategoriaEconomica": null,
+      "nmGrupoDespesa": null,
+      "descUnGestora": "UG FME - Fundo Municipal de Educação",
+      "notaEmpenho": "2026NE006694",
+      "dataEmpenho": "19/08/2026",
+      "nomeCredor": "PHM CONSTRUCOES E COMBATE A INCENDIO LTDA",
+      "fonteRecurso": "Recursos Não Vinculados de Impostos - Tesouro - Educação",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "subElemDespesa": "Manutenção e Conservação de Máquinas e Equipamentos",
+      "valEmpenhado": "209.325,00",
+      "valBrutLiquidacao": null,
+      "pago": null
+    }
+  ],
+  "liquidacoes": [
+    {
+      "id": "b6bc4c3e-dcae-4416-a3c3-0e4db2487590",
+      "descOrgao": "Secretaria Municipal da Educação",
+      "siglaOrgao": "SMED",
+      "notaEmpenho": "2026NE006694",
+      "codUnGestora": "441010",
+      "descUnGestora": "UG FME - Fundo Municipal de Educação",
+      "siglaUnGestora": "FME",
+      "nomeCredor": "PHM CONSTRUCOES E COMBATE A INCENDIO LTDA",
+      "notaLiquidacao": "2026NL087767",
+      "notaLancamento": "2026NL087767",
+      "numProcesso": "02816832026",
+      "dataLiquidacao": "18/12/2026",
+      "valLiqLiquidacao": "22.336,80",
+      "valBrutLiquidacao": "22.336,80",
+      "valEmpenho": "209.325,00",
+      "descObsLiquidacao": "12/2026#00313/2026# PROCESSO 281683/2026, NF 10320, 1ª MEDIÇÃO, SERVIÇOS DE MANUTENÇÃO, RE",
+      "pago": "0,00"
+    }
+  ],
+  "pagamentos": [
+    {
+      "id": "43822c3d-3506-4fde-baa3-30a607bda1fb",
+      "descOrgao": "Secretaria Municipal da Educação",
+      "siglaOrgao": "SMED",
+      "notaEmpenho": "2026NE006694",
+      "codUnGestora": "441010",
+      "descUnGestora": "UG FME - Fundo Municipal de Educação",
+      "siglaUnGestora": "FME",
+      "nomeCredor": "PHM CONSTRUCOES E COMBATE A INCENDIO LTDA",
+      "notaLiquidacao": "2026NL087767",
+      "ordBancaria": "2026OB080661",
+      "elemDespesa": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "valEmpenhado": "R$ 209.325,00",
+      "dataPagamento": "23/12/2026",
+      "pago": "R$ 20.147,79",
+      "descTipoPagamento": null,
+      "processoPagamento": null,
+      "detalhamento": null
+    }
+  ],
+  "tema": "Educação e Escolas",
+  "vocacao": "Vizinhança e Comunidade",
+  "semaforo": {
+    "status": "VERDE",
+    "rotulo": "Verde (No Prazo)",
+    "motivos": [
+      "Obra dentro do cronograma contratual vigente e com Variação Contratual Acumulada inferior a 10%"
+    ],
+    "deltaPercentualValor": 0.0
+  },
+  "nivel": "Escopo Cidade (Não-Localizado)",
+  "bairro": null,
+  "prefeituraBairro": null,
+  "latitude": null,
+  "longitude": null,
+  "estagioAlocacao": "Cache",
+  "fontesOficiais": {
+    "portalTransparencia": {
+      "nome": "Portal da Transparência de Salvador",
+      "url": "https://www.transparencia.salvador.ba.gov.br/"
+    },
+    "chaveCanonica": {
+      "cdUnidadeGestora": "441010",
+      "unidadeGestora": "SMED",
+      "nuContratoSigef": "2026CT004845"
+    },
+    "nuProcesso": "1760892024",
+    "domContrato": {
+      "nuDom": null,
+      "url": null
+    },
+    "domAditivos": [],
+    "lastroTerritorial": {
+      "nivel": "Escopo Cidade (Não-Localizado)",
+      "estagioAlocacao": "Cache",
+      "bairro": null,
+      "prefeituraBairro": null,
+      "origem": "Contrato sem localização territorial específica (Cache)"
+    }
+  },
+  "cdUnidadeGestora": "441010",
+  "consultaPagamentosConcluida": true,
+  "apuracaoPagamentos": {
+    "registrosSemValor": 0,
+    "limitacoesConhecidas": [],
+    "dataReferencia": "2026-12-28",
+    "pagamentosConsolidados": false,
+    "situacao": "saldo_registrado"
+  },
+  "repeticoesColeta": [],
+  "janelaPagamentos": {
+    "dataInicio": "2025-01-01T03:00:00.000Z",
+    "dataFim": "2028-12-31T03:00:00.000Z"
+  },
+  "versaoDados": "27fe49f2bcf04ae8b41e07e85576cbaf"
+}
